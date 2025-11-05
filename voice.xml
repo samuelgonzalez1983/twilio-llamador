@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Response>
+  <Say voice="alice" language="es-ES">Hola, esta es una llamada de prueba desde mi aplicación en Mac.</Say>
+</Response>
